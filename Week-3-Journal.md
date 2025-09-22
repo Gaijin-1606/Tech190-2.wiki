@@ -1,0 +1,3 @@
+Greetings this is Dominic Simon week 3 Journal.  My entry hasn't changed much from last week, I haven't learned much more about game development, however I am learning more about animation, specifically using 2D effects with 3D models to get a more cartoony feel, something that can be applied to game design.
+
+I still haven't learned much more in Unity, I haven't had much time to delve into it.  The problems I had with the Flappy Bird game are the same as last time, however I have started on the concept art for my final game project.
